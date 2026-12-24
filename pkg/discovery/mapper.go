@@ -222,6 +222,8 @@ func detectExecutionClientType(name string) client.Type {
 		return client.Erigon
 	case strings.Contains(nameLower, "reth"):
 		return client.Reth
+	case strings.Contains(nameLower, "ethrex"):
+		return client.Ethrex
 	default:
 		return client.Unknown
 	}
@@ -285,7 +287,8 @@ func detectServiceType(name string) network.ServiceType {
 			strings.Contains(nameLower, "besu") ||
 			strings.Contains(nameLower, "nethermind") ||
 			strings.Contains(nameLower, "erigon") ||
-			strings.Contains(nameLower, "reth") {
+			strings.Contains(nameLower, "reth") ||
+			strings.Contains(nameLower, "ethrex") {
 			return network.ServiceTypeExecutionClient
 		}
 

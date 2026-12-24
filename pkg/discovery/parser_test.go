@@ -239,6 +239,7 @@ func TestDetectServiceType(t *testing.T) {
 		{"nethermind", "nethermind-1", network.ServiceTypeExecutionClient},
 		{"erigon", "erigon", network.ServiceTypeExecutionClient},
 		{"reth", "reth-node", network.ServiceTypeExecutionClient},
+		{"ethrex", "ethrex-node", network.ServiceTypeExecutionClient},
 
 		// Consensus clients
 		{"lighthouse", "cl-1-lighthouse", network.ServiceTypeConsensusClient},
