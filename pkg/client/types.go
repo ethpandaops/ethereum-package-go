@@ -24,6 +24,7 @@ const (
 	Nimbus     Type = "nimbus"
 	Lodestar   Type = "lodestar"
 	Grandine   Type = "grandine"
+	Ethlambda  Type = "ethlambda"
 
 	// Unknown client
 	Unknown Type = "unknown"
@@ -58,7 +59,7 @@ func (t Type) MarshalYAML() (any, error) {
 // IsConsensus returns true if the client type is a consensus client
 func (t Type) IsConsensus() bool {
 	switch t {
-	case Lighthouse, Teku, Prysm, Nimbus, Lodestar, Grandine:
+	case Lighthouse, Teku, Prysm, Nimbus, Lodestar, Grandine, Ethlambda:
 		return true
 	default:
 		return false

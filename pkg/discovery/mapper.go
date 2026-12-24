@@ -244,6 +244,8 @@ func detectConsensusClientType(name string) client.Type {
 		return client.Lodestar
 	case strings.Contains(nameLower, "grandine"):
 		return client.Grandine
+	case strings.Contains(nameLower, "ethlambda"):
+		return client.Ethlambda
 	default:
 		return client.Unknown
 	}
@@ -293,7 +295,8 @@ func detectServiceType(name string) network.ServiceType {
 			strings.Contains(nameLower, "prysm") ||
 			strings.Contains(nameLower, "nimbus") ||
 			strings.Contains(nameLower, "lodestar") ||
-			strings.Contains(nameLower, "grandine") {
+			strings.Contains(nameLower, "grandine") ||
+			strings.Contains(nameLower, "ethlambda") {
 			return network.ServiceTypeConsensusClient
 		}
 	}

@@ -8,6 +8,7 @@ const (
 	ClientNimbus     ClientType = "nimbus"
 	ClientLodestar   ClientType = "lodestar"
 	ClientGrandine   ClientType = "grandine"
+	ClientEthlambda  ClientType = "ethlambda"
 )
 
 // ConsensusClient represents a common interface for all consensus layer clients

@@ -247,6 +247,7 @@ func TestDetectServiceType(t *testing.T) {
 		{"nimbus", "nimbus-bn", network.ServiceTypeConsensusClient},
 		{"lodestar", "lodestar", network.ServiceTypeConsensusClient},
 		{"grandine", "grandine-beacon", network.ServiceTypeConsensusClient},
+		{"ethlambda", "ethlambda", network.ServiceTypeConsensusClient},
 
 		// Other services
 		{"validator", "validator-1", network.ServiceTypeValidator},
