@@ -76,6 +76,7 @@ func TestDetectClientType(t *testing.T) {
 		{"detect nimbus", "nimbus-eth2", client.Nimbus},
 		{"detect lodestar", "lodestar-beacon", client.Lodestar},
 		{"detect grandine", "grandine-full", client.Grandine},
+		{"detect ethlambda", "cl-1-ethlambda-geth", client.Ethlambda},
 
 		// Unknown
 		{"unknown client", "random-service", client.Unknown},

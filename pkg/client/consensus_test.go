@@ -173,6 +173,7 @@ func TestConsensusClientTypes(t *testing.T) {
 		{Nimbus, true},
 		{Lodestar, true},
 		{Grandine, true},
+		{Ethlambda, true},
 		{Geth, false},
 		{Besu, false},
 		{Unknown, false},

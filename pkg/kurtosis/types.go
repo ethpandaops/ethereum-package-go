@@ -102,6 +102,8 @@ func DetectClientType(serviceName string) client.Type {
 			return client.Lodestar
 		case contains(serviceName, "grandine"):
 			return client.Grandine
+		case contains(serviceName, "ethlambda"):
+			return client.Ethlambda
 		}
 	}
 
@@ -153,6 +155,8 @@ func DetectClientType(serviceName string) client.Type {
 		return client.Lodestar
 	case contains(serviceName, "grandine"):
 		return client.Grandine
+	case contains(serviceName, "ethlambda"):
+		return client.Ethlambda
 	default:
 		return client.Unknown
 	}

@@ -26,6 +26,7 @@ func TestTypeIsExecution(t *testing.T) {
 		{Nimbus, false},
 		{Lodestar, false},
 		{Grandine, false},
+		{Ethlambda, false},
 		{Unknown, false},
 	}
 

@@ -20,7 +20,7 @@ func TestGetPresetConfig(t *testing.T) {
 			preset:    PresetAllELs,
 			expectErr: false,
 			validateFunc: func(t *testing.T, config *EthereumPackageConfig) {
-				assert.Len(t, config.Participants, 5) // All 5 EL clients
+				assert.Len(t, config.Participants, 6) // All 6 EL clients
 
 				// Check that all use Lighthouse as CL
 				for _, p := range config.Participants {
@@ -38,6 +38,7 @@ func TestGetPresetConfig(t *testing.T) {
 				assert.True(t, elTypes[client.Nethermind])
 				assert.True(t, elTypes[client.Erigon])
 				assert.True(t, elTypes[client.Reth])
+				assert.True(t, elTypes[client.Ethrex])
 			},
 		},
 		{
@@ -45,7 +46,7 @@ func TestGetPresetConfig(t *testing.T) {
 			preset:    PresetAllCLs,
 			expectErr: false,
 			validateFunc: func(t *testing.T, config *EthereumPackageConfig) {
-				assert.Len(t, config.Participants, 6) // All 6 CL clients
+				assert.Len(t, config.Participants, 7) // All 7 CL clients
 
 				// Check that all use Geth as EL
 				for _, p := range config.Participants {
@@ -64,6 +65,7 @@ func TestGetPresetConfig(t *testing.T) {
 				assert.True(t, clTypes[client.Nimbus])
 				assert.True(t, clTypes[client.Lodestar])
 				assert.True(t, clTypes[client.Grandine])
+				assert.True(t, clTypes[client.Ethlambda])
 			},
 		},
 		{
@@ -71,8 +73,8 @@ func TestGetPresetConfig(t *testing.T) {
 			preset:    PresetAllClientsMatrix,
 			expectErr: false,
 			validateFunc: func(t *testing.T, config *EthereumPackageConfig) {
-				// 5 EL clients * 6 CL clients = 30 combinations
-				assert.Len(t, config.Participants, 30)
+				// 6 EL clients * 7 CL clients = 42 combinations
+				assert.Len(t, config.Participants, 42)
 
 				// Check that all combinations are present
 				combinations := make(map[string]bool)
@@ -81,7 +83,7 @@ func TestGetPresetConfig(t *testing.T) {
 					combinations[key] = true
 					assert.Equal(t, 1, p.Count)
 				}
-				assert.Len(t, combinations, 30)
+				assert.Len(t, combinations, 42)
 			},
 		},
 		{

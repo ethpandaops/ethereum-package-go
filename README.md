@@ -48,7 +48,7 @@ func main() {
 ethereum.Minimal()         // Geth + Lighthouse (1 node)
 ethereum.AllELs()          // All execution clients + Lighthouse
 ethereum.AllCLs()          // Geth + all consensus clients  
-ethereum.AllClientsMatrix() // All combinations (30 nodes)
+ethereum.AllClientsMatrix() // All combinations (42 nodes)
 ```
 
 ### Custom Options

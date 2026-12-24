@@ -50,6 +50,11 @@ func getAllELsConfig() *EthereumPackageConfig {
 				CLType: client.Lighthouse,
 				Count:  1,
 			},
+			{
+				ELType: client.Ethrex,
+				CLType: client.Lighthouse,
+				Count:  1,
+			},
 		},
 	}
 }
@@ -89,6 +94,11 @@ func getAllCLsConfig() *EthereumPackageConfig {
 				CLType: client.Grandine,
 				Count:  1,
 			},
+			{
+				ELType: client.Geth,
+				CLType: client.Ethlambda,
+				Count:  1,
+			},
 		},
 	}
 }
@@ -101,6 +111,7 @@ func getAllClientsMatrixConfig() *EthereumPackageConfig {
 		client.Nethermind,
 		client.Erigon,
 		client.Reth,
+		client.Ethrex,
 	}
 
 	clClients := []client.Type{
@@ -110,6 +121,7 @@ func getAllClientsMatrixConfig() *EthereumPackageConfig {
 		client.Nimbus,
 		client.Lodestar,
 		client.Grandine,
+		client.Ethlambda,
 	}
 
 	var participants []ParticipantConfig
